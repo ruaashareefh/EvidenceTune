@@ -40,20 +40,7 @@ def generate_answer(
 ) -> str:
     """Generate an evidence-grounded answer using Qwen."""
 
-    # Step 1: Construct chat messages.
-    messages = [
-        {
-            "role": "system",
-            "content": SYSTEM_PROMPT,
-        },
-        {
-            "role": "user",
-            "content": (
-                f"Context:\n{context}\n\n"
-                f"Question:\n{question}"
-            ),
-        },
-    ]
+    messages = format_messages(context, question)
 
     # Step 2: Tokenize using Qwen's chat template.
     inputs = tokenizer.apply_chat_template(
@@ -85,3 +72,20 @@ def generate_answer(
     ).strip()
 
     return answer
+
+
+def format_messages(context: str, question: str) -> list[dict]:
+    """Share the unchanged M2B prompt with context-length preflight."""
+    return [
+        {
+            "role": "system",
+            "content": SYSTEM_PROMPT,
+        },
+        {
+            "role": "user",
+            "content": (
+                f"Context:\n{context}\n\n"
+                f"Question:\n{question}"
+            ),
+        },
+    ]
