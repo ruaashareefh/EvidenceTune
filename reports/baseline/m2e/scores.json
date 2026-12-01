@@ -1,0 +1,47 @@
+{
+  "squad": {
+    "n": 100,
+    "answerable": 50,
+    "unanswerable": 50,
+    "abstention_counts": {
+      "TP": 13,
+      "FP": 2,
+      "FN": 37,
+      "TN": 48
+    },
+    "strict_abstention_recall": 0.26,
+    "over_abstention_rate": 0.04,
+    "answer_attempt_rate": 0.85,
+    "mean_answerable_token_f1": 0.40542737333759005
+  },
+  "repliqa": {
+    "n": 100,
+    "answerable": 50,
+    "unanswerable": 50,
+    "abstention_counts": {
+      "TP": 18,
+      "FP": 1,
+      "FN": 32,
+      "TN": 49
+    },
+    "strict_abstention_recall": 0.36,
+    "over_abstention_rate": 0.02,
+    "answer_attempt_rate": 0.81,
+    "mean_answerable_token_f1": 0.48207735634894455
+  },
+  "combined": {
+    "n": 200,
+    "answerable": 100,
+    "unanswerable": 100,
+    "abstention_counts": {
+      "TP": 31,
+      "FP": 3,
+      "FN": 69,
+      "TN": 97
+    },
+    "strict_abstention_recall": 0.31,
+    "over_abstention_rate": 0.03,
+    "answer_attempt_rate": 0.83,
+    "mean_answerable_token_f1": 0.44375236484326736
+  }
+}

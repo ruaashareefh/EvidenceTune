@@ -1,0 +1,1015 @@
+{
+  "seed": 42,
+  "method": "random.Random(42).sample; source order; squad then repliqa; answerable then unanswerable; 50 per stratum",
+  "source_sha256": {
+    "data/eval/external/lavi2026_v1/squad_dev.jsonl": "1c450a27669d11f7b252b43794ffcd4ec143a189019e86ee95e4ce86d63feca0",
+    "data/eval/external/lavi2026_v1/repliqa_dev.jsonl": "1253b905ddf9d61eee9cae4245c53aab8de54abec4fae192273f9734ebcecc05"
+  },
+  "baseline_overlap": {
+    "ids": [],
+    "context_question": [],
+    "passages": []
+  },
+  "selected": [
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000327",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000057",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000012",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000379",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000140",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000125",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000114",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000071",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000377",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000052",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000346",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000279",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000044",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000302",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000216",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000016",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000015",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000047",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000111",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000119",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000258",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000308",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000013",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000287",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000101",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000366",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000332",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000359",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000214",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000112",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000229",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000301",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000142",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000003",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000388",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000081",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000357",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000174",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000079",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000110",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000390",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000172",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000194",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000049",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000183",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000176",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000309",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000135",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000022",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:answerable:000373",
+      "dataset": "squad",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000235",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000274",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000063",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000193",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000040",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000282",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000150",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000321",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000316",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000185",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000295",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000098",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000360",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000035",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000023",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000338",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000116",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000395",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000148",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000119",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000051",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000194",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000142",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000232",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000325",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000186",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000083",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000189",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000181",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000107",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000343",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000136",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000359",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000349",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000331",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000036",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000311",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000087",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000273",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000373",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000125",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000236",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000138",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000327",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000352",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000285",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000112",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000350",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000166",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:squad:val:unanswerable:000393",
+      "dataset": "squad",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000397",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000028",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000117",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000016",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000161",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000205",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000137",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000033",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000108",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000290",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000367",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000335",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000255",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000202",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000329",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000234",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000073",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000135",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000071",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000126",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000381",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000287",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000275",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000134",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000382",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000299",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000219",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000298",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000204",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000185",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000112",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000070",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000260",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000252",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000046",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000386",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000024",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000056",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000078",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000321",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000081",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000348",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000216",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000305",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000032",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000197",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000195",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000239",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000270",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:answerable:000128",
+      "dataset": "repliqa",
+      "answerable": true
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000283",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000005",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000348",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000369",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000058",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000349",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000274",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000384",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000136",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000393",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000328",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000174",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000057",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000150",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000222",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000080",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000232",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000001",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000368",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000134",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000256",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000390",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000091",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000259",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000054",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000320",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000152",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000327",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000311",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000101",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000078",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000191",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000082",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000276",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000398",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000271",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000000",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000306",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000165",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000250",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000009",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000185",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000157",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000122",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000029",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000123",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000290",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000040",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000043",
+      "dataset": "repliqa",
+      "answerable": false
+    },
+    {
+      "example_id": "lavi2026:9ea9afbd2aa0:repliqa:val:unanswerable:000374",
+      "dataset": "repliqa",
+      "answerable": false
+    }
+  ]
+}
